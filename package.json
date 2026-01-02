@@ -10,7 +10,8 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "lint": "expo lint",
-    "deploy": "gh-pages -d dist"
+    "build": "npx expo export -p web && touch dist/.nojekyll",
+    "deploy": "npm run build && gh-pages -d dist"
   },
   "dependencies": {
     "@expo/vector-icons": "^15.0.3",
