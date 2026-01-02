@@ -8,6 +8,9 @@ import { useColorScheme } from '@/hooks/use-color-scheme';
 
 export const unstable_settings = {
   initialRouteName: "index",
+  config: {},
+  // Use hash-based routing for web on GitHub Pages:
+  useHash: true,
 };
 
 export const linking = {
