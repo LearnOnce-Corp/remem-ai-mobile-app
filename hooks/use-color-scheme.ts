@@ -1,1 +1,1 @@
-export { useColorScheme } from 'react-native';
+export const useColorScheme = () => 'dark' as 'light' | 'dark';
